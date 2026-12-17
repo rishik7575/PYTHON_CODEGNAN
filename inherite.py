@@ -179,3 +179,94 @@
 # m.salary()     
 
 # employee.salary(m)
+
+
+##############################################################################################################################
+
+
+# class vehicle:
+#     def start(self):
+#         print("Vehicle engine started")
+#     def fuel(self):
+#         print("Vehicle uses fuel")
+# class ElectricCar(vehicle):
+#     def start(self):
+#         print("Electric car started silently")
+#     def charge(self):
+#         print("Electric car is charging")        
+
+# e=ElectricCar()
+# e.start()
+# e.fuel()
+# e.charge()
+# vehicle.start(e)        
+
+
+
+##############################################################################################################################
+
+
+# class person:
+#     def display(self):
+#         print("this is a person")
+# class student(person):
+#     def display(self):
+#         print("this is a student")   
+#         super().display()     
+
+
+# s=student()
+# s.display()        
+
+
+##############################################################################################################################
+
+
+# class person:
+#     def __init__(self,name,age):
+#         self.name=name
+#         self.age=age
+#     def display_person(self):
+#         print(self.name)
+#         print(self.age)    
+# class student(person):
+#     def __init__(self, name, age,course):
+#         self.course=course 
+#         super().__init__(name,age)
+#     def display_student(self):
+#         print(self.course)
+                
+# s=student("rishik",21,"DS")
+# s.display_person()
+# s.display_student()
+
+
+##############################################################################################################################
+
+
+# class employee:
+#     def __init__(self,name,basic_salary):
+#         self.name=name
+#         self.basic_salary=basic_salary
+#     def display_employee(self):
+#         print("Name:",self.name)
+#         print("Basic Salary:",self.basic_salary)    
+# class manager(employee):
+#     def __init__(self, name, basic_salary,bonus):
+#         super().__init__(name,basic_salary)
+#         self.bonus=bonus
+#     def calculate_salary(self):
+#         total_salary=self.basic_salary+self.bonus 
+#         print("Bonus:",self.bonus)   
+#         print("Total Salary:",total_salary)
+
+# m=manager("rahul",30000,2000)
+# m.display_employee()
+# m.calculate_salary()        
+
+
+
+##############################################################################################################################
+
+
+
