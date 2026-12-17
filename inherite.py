@@ -270,3 +270,78 @@
 
 
 
+# class bankaccount:
+#     def __init__(self,account_holder,balance):
+#         self.account_honder=account_holder
+#         self.balance=balance
+#         print("Account Holder :",self.account_honder)
+#     def display_balance(self):
+#         print("Balance:",self.balance)    
+
+# class SavingsAccount(bankaccount):
+#     def __init__(self,account_holder,balance, interest):
+#         self.interest=interest
+        
+#         super().__init__(account_holder,balance)
+#     def add_interest(self):
+#         self.balance=self.balance + self.interest
+#         print("Updated Balance",self.balance)
+#         print("Interest",self.interest)
+# s=SavingsAccount("Rahul",10000,500)        
+# s.display_balance()
+# s.add_interest()
+
+
+##############################################################################################################################
+
+
+# class student:
+#     def __init__(self,name,marks):
+#         self.name=name
+#         self.marks=marks
+#     def display(self):
+#         print("Name:",self.name)
+#         print("Marks:",self.marks)   
+# class result(student):
+#     def __init__(self, name, marks,subject):
+        
+#         super().__init__(name,marks)
+#         self.subject=subject
+#     def display(self):
+#         super().display()
+       
+#         print("Subject:",self.subject)
+#         if self.marks >= 40:
+#             print("Result:Pass")
+#         else:
+#             print("Result:Fail")
+
+# r=result("Rahul",75,"Python")   
+# # student.display(r)   
+# r.display()      
+
+
+##############################################################################################################################
+
+
+class product:
+    def __init__(self,product_name,price):
+        self.product_name=product_name
+        self.price=price
+    def display_product(self):
+        print("Product Name:",self.product_name) 
+        print("Price:",self.price)   
+
+class discountproduct(product) :
+    def __init__(self, product_name, price,discount):       
+        super().__init__(product_name,price)
+        self.discount=discount
+    def display_product(self):    
+        super().display_product()
+        print("Discount:",self.discount,"%")
+        self.price=self.price-(self.price*self.discount)/100
+        print("Final price",self.price) 
+
+
+d=discountproduct("Laptop",50000,10)  
+d.display_product()
