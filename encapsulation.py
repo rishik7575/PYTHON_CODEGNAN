@@ -53,5 +53,65 @@
 
 ############################################################################################################################
 
+# class bankaccount:
+#     def __init__(self,account_holder,balance):
+#         self.account_holder=account_holder
+#         self.__balance=balance
+#     def get_balance(self):
+#         return self.__balance
 
-    
+#     def set_balance(self,balance):
+
+#         if balance>=0:
+#             self.__balance=balance    
+#         else:
+#              pass
+
+# b=bankaccount("rahul",5000)
+# # print("current balance",b.get_balance())
+
+# # b.set_balance(3000)
+# # print("updated balance:",b.get_balance())
+# # b.set_balance(-2000)
+# # print("updated balance:",b.get_balance())
+
+# b.set_balance(7000)
+# b.set_balance(-500)
+# b.set_balance(9000)
+
+# print(b.get_balance())
+
+
+############################################################################################################################
+
+
+# class atm:
+#     def __init__(self,balance):
+#         self.__balance=balance
+
+
+#     def get_balance(self):
+#         return self.__balance
+#     def withdraw(self,amount):
+        
+#         if amount>self.__balance:   
+#             print("insufficient fund")
+#         elif amount<=0:
+#             print("invalid amount")
+#         else:
+#             self.__balance=self.__balance-amount
+#             print("withdraw succesful")
+# a = atm(10000)
+
+# a.withdraw(3000)
+# print("Remaining balance:", a.get_balance())  
+# a.withdraw(9000)
+# print("Remaining balance:", a.get_balance())  
+# a.withdraw(-500)
+
+# print("Remaining balance:", a.get_balance())            
+
+
+############################################################################################################################
+
+
