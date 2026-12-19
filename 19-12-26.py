@@ -50,3 +50,13 @@
 # r+ = read and write
 # b= binary mode
 # 
+
+# file=open("21-12-26.py","x")
+
+file=open("data.txt","r")
+
+content=file.read()
+print(content)
+file.close()
+
+
