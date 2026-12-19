@@ -115,3 +115,29 @@
 ############################################################################################################################
 
 
+# class atm:
+#     def __init__(self,balance):
+#         self.__balance=balance
+#     def get_balance(self):
+#         return self.__balance
+#     def deposit(self,amount):
+#         self.amount=amount
+#         if self.amount>0:
+#             self.__balance=self.amount+self.__balance
+#             print(self.__balance)
+#         else:
+#             print("invalid amount")
+#     def withdraw(self,amount):
+#         if amount   >self.__balance:
+#             print("insufficient amount")
+#         else:
+#             print("withdraw succesful")
+#             self.__balance=self.__balance-amount
+#             print(self.__balance)     
+# a = atm(10000)
+
+# a.deposit(5000)
+# a.withdraw(3000)
+# a.deposit(-500)
+
+# print("Final balance:", a.get_balance())

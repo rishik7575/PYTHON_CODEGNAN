@@ -53,10 +53,19 @@
 
 # file=open("21-12-26.py","x")
 
-file=open("data.txt","r")
+# file=open("data.txt","r")
 
-content=file.read()
-print(content)
-file.close()
+# content=file.read()
+# print(content)
+# file.close()
+
+
+## writing ti the file
+
+# file=open("data.txt","w")
+# file.write("hi rishik\n")
+# file.write("\nhikk ")
+
+# file.close()
 
 

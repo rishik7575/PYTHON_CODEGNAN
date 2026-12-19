@@ -1,11 +1,3 @@
-Requirements:
-1. Constructor accepts balance.
-2. Store balance as private (__balance).
-3. Create get_balance() to return the balance.
-4. Create deposit(amount):
-   - If amount is greater than 0, add it to the balance.
-   - Otherwise, print "Invalid deposit amount".
-5. Create withdraw(amount):
-   - If amount is greater than the balance, print "Insufficient balance".
-   - If amount is less than or equal to 0, print "Invalid withdrawal amount".
-   - Otherwise, deduct the amount.
+hi rishik
+
+hikk 
