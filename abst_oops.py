@@ -27,4 +27,4 @@ class upi(payment):
         print("Paid",amount," using UPI")    
 
 u=upi()
-u.pay(50)        
+u.pay(560)        
