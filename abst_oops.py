@@ -113,30 +113,73 @@
 
 # class product:
 #     def __init__(self,prod_name,price,available_qnt):
-#         self.prod_name=prod_name
-#         self.price=price
-#         self.available_qnt=available_qnt
-#     def purchase(self,qnt):
-#         if qnt<=self.available_qnt:
-#             self.available_qnt=self.available_qnt-qnt
-#             print("order placed")
-#         else:
-#             print("order not placed ")
-#     def update_stock(self,upd):
-#         if upd>=1:
-#            self.available_qnt=self.available_qnt+upd
-#            print("available qnt is ",self.available_qnt)
-#         else:
-#             print("update not possible")
-#     def info(self):
-#         print(self.prod_name)
-#         print(self.available_qnt)
-#         print(self.price)
+# #         self.prod_name=prod_name
+# #         self.price=price
+# #         self.available_qnt=available_qnt
+# #     def purchase(self,qnt):
+# #         if qnt<=self.available_qnt:
+# #             self.available_qnt=self.available_qnt-qnt
+# #             print("order placed")
+# #         else:
+# #             print("order not placed ")
+# #     def update_stock(self,upd):
+# #         if upd>=1:
+# #            self.available_qnt=self.available_qnt+upd
+# #            print("available qnt is ",self.available_qnt)
+# #         else:
+# #             print("update not possible")
+# #     def info(self):
+# #         print(self.prod_name)
+# #         print(self.available_qnt)
+# #         print(self.price)
 
-# p=product("puri",20,2)
-# p.update_stock(30)
-# p.purchase(40)
-# p.info()
+# # p=product("puri",20,2)
+# # p.update_stock(30)
+# # p.purchase(40)
+# # p.info()
+
+
+# # class employe:
+# #     def __init__(self,name,salary):
+# #         self.name=name
+# #         self.__salary=salary
+# #     def get_salary(self):
+# #         return self.__salary    
+# #     def set_salary(self,amount):
+# #         if amount>=1:
+# #           self.__salary=self.__salary+amount
+# #           print("update succesful",self.__salary)
+# #         else:
+# #             print("update of slary not possible")
+# # e=employe("rishik",100000)
+# # e.set_salary(3000)
+
+
+
+# class bankccount:
+#     def __init__(self,name,balance):
+#         self.name=name
+#         self.__balance=balance
+#     def get_balance(self):
+#         return self.__balance
+#     def set_dep(self,amount):
+#         if amount>=1:
+#             self.__balance=self.__balance+amount
+#             print("depost succesful",self.__balance)
+#         else:
+#             print("invalid amount")
+#     def set_with(self,cash):
+#         if cash<=self.__balance and cash>0:
+#             self.__balance=self.__balance-cash
+#             print("withdraw succesful",self.__balance)
+#         else:
+#             print("not valid")
+# b=bankccount("rahul",10000)
+# b.set_dep(2000)
+# b.set_with(10000)           
+
+
+
 
 
 
