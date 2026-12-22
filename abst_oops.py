@@ -28,3 +28,117 @@
 
 # u=upi()
 # u.pay(560)        
+
+
+
+
+
+# from abc import ABC,abstractmethod
+# class notification(ABC):
+#     @abstractmethod
+#     def send(self,message):
+#         pass
+# class email(notification)        :
+#     def send(self,message):
+
+#         print("Sending Email: ",message)
+
+
+# e = email()
+# e.send("Your order is confirmed")   
+# 
+# 
+# class student:
+#     def __init__(self,name,age):
+#         self.name=name
+#         self.age=age
+#     def display_methods(self)    :
+#         print("name:",self.name)
+#         print("Age:",self.age)
+
+# s=student("rishik",21)
+# s1=student("rahuk",22)
+# s.display_methods()
+# s1.display_methods()
+
+# class company:
+#     def __init__(self,emp_name,salary):
+#         self.emp_name=emp_name
+#         self.salary=salary
+#         self.inc=0
+#     def increment(self,inc):
+#         self.inc=inc
+#         self.salary=self.salary + self.inc  
+
+#     def emp_info(self)   :
+#         print(self.emp_name)
+#         print(self.salary)
+#         print(self.inc)
+
+# c=company("rishik",30000)
+# c.increment(2000)
+# c.emp_info()
+
+# c1=company("ri",30000)
+# c1.increment(2000)
+# c1.emp_info()
+
+
+# class bank_account:
+#     def __init__(self,holder_name,balance):
+#         self.holder_name=holder_name
+#         self.balance=balance
+#         self.amount=0
+#     def deposit(self,amount):
+#         self.amount=amount
+#         if self.amount>=1:
+#             self.balance=self.balance + self.amount
+#             print("deposit succes",self.balance)
+#         else:    
+#             print("deposit not possible")
+#     def withdraw(self,amount):
+#         if amount<=self.balance:
+#             self.balance=self.balance-amount
+#             print("with draw succes",self.balance)
+#         else:
+#             print("withdraw not possible")
+#     def acc_infr(self):
+#         print(self.holder_name)
+#         print(self.balance)   
+# b=bank_account("r",20000)   
+# b.deposit(4000)         
+# b.withdraw(20000) 
+
+
+
+# class product:
+#     def __init__(self,prod_name,price,available_qnt):
+#         self.prod_name=prod_name
+#         self.price=price
+#         self.available_qnt=available_qnt
+#     def purchase(self,qnt):
+#         if qnt<=self.available_qnt:
+#             self.available_qnt=self.available_qnt-qnt
+#             print("order placed")
+#         else:
+#             print("order not placed ")
+#     def update_stock(self,upd):
+#         if upd>=1:
+#            self.available_qnt=self.available_qnt+upd
+#            print("available qnt is ",self.available_qnt)
+#         else:
+#             print("update not possible")
+#     def info(self):
+#         print(self.prod_name)
+#         print(self.available_qnt)
+#         print(self.price)
+
+# p=product("puri",20,2)
+# p.update_stock(30)
+# p.purchase(40)
+# p.info()
+
+
+
+
+        
