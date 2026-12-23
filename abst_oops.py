@@ -184,4 +184,185 @@
 
 
 
+# class employee:
+#     def __init__(self,emp_name,salary):
+#         self.emp_name=emp_name
+#         self.salary=salary
+# class manager(employee):
+#     def __init__(self, emp_name, salary,department):
+#         super().__init__(emp_name,salary)
+#         self.department=department
+#     def info(self):
+#         print(self.emp_name,self.salary,self.department)    
+
+# m=manager("r",2,"cd")
+# m.info()
+
+
+# class vehicle:
+#     def __init__(self,name,price):
+#         self.name=name
+#         self.price=price
+#     def calculate_tax(self):
+#         tax=self.price*0.05
+#         print(tax)  
+# class car(vehicle):
+#     def __init__(self,name,price,car_type):
+#         super().__init__(name,price)
+#         self.car_type=car_type
+#     def calculate_tax(self) :
+#         tax=self.price*0.10
+#         print(tax)  
+# v=vehicle("bmw",1550)
+# v.calculate_tax()
+# c=car("s",2888,"suv")
+# c.calculate_tax()
+
+
+# class employee:
+#     def __init__(self,name,salary):
+#         self.name=name
+#         self.salary=salary
+#     def calculate_bonus(self):
+#         bonus=self.salary*0.05
+#         print(bonus) 
+# class manager(employee):
+#     def __init__(self, name, salary,department):
+#         super().__init__(name, salary)           
+#         self.department=department
+#     def calculate_bonus(self):
+#         bonus=self.salary*0.15
+#         print(bonus)
+# e=employee("r",1000)
+# e.calculate_bonus()
+# m=manager("s",3000,"ws")
+# m.calculate_bonus()            
+
+
+# from abc import ABC,abstractmethod
+
+# class payment(ABC):
+#     @abstractmethod
+#     def pay(self):
+#         pass
+# class upi(payment):
+#     def pay(self):
+#         print("uip payment")
+# class card(payment):
+#     def pay(self):
+#         print("card payment")
+# u=upi() 
+# u.pay()
+# c=card()
+# c.pay()       
+
+# from abc import ABC,abstractmethod
+# class HospitalWork(ABC):
+#     @abstractmethod
+#     def perform_duty(self):
+#         pass
+
+# class employee(HospitalWork):
+#     def __init__(self,emp_name,salary):
+#         self.emp_name=emp_name
+#         self.__salary=salary
+       
+#     def get_salary(self):
+#         return self.__salary
+#     def set_salary(self,salary):
+#         if salary>=0:
+#             print(self.__salary)
+#         else:
+#             pass
+#     def info(self):
+#             print(self.emp_name)
+#             print(self.get_salary())     
+#     def perform_duty(self):
+#         print("employee performing duety")
+#     def calculate_bonus(self):
+#         self.__salary=self.__salary*0.05
+#         print(self.__salary)
         
+# class doctor(employee):
+#     def __init__(self, emp_name, salary,specialization):
+#         super().__init__(emp_name, salary)
+#         self.specialization=specialization
+#     def perform_duty(self):
+#         print("doctorm perform duety")
+#     def info(self):
+#             print(self.emp_name)
+#             print(self.get_salary()) 
+#             print(self.specialization)    
+#     def calculate_bonus(self):
+#             self.__salary=self.get_salary()*0.15
+#             print(self.__salary)
+
+# e=employee("r",10)
+# e.info()
+# e.perform_duty()
+# e.calculate_bonus()
+
+# d=doctor("s",30,"bds")
+# d.info()
+# d.perform_duty()
+# d.calculate_bonus()
+
+
+# from abc import ABC,abstractmethod
+
+# class library(ABC):
+#    @abstractmethod
+#    def info(self):
+#         pass
+# class child(library):
+#     def info(self,book_name,quantity):
+
+from abc import ABC,abstractmethod
+
+class library:
+    def __init__(self,name,quantity,price):
+        self.name=name
+        self.__quantity=quantity
+        self.price=price
+        self.membership_attr = False
+    def get_quantity(self):
+        return self.__quantity
+    def set_quantity(self,amount):
+        if  amount>=0 :
+            self.__quantity=self.__quantity+amount
+            print("value updated",self.__quantity)
+        else:
+            print("not unpaded")
+    def cal(self):
+            if not self.membership_attr:
+             discount= self.price*0.05     
+             print(discount)   
+class premium_book(library):
+    def __init__(self,name,quantity,membership_attr,price):
+        super().__init__(name,quantity,price)        
+        self.membership_attr=membership_attr
+    
+    def cal(self):
+        if self.membership_attr:
+            discount= self.price*0.15
+            print(discount)
+
+class borrow(ABC):
+    @abstractmethod
+    def borr(self):
+        pass
+class kid(borrow):
+    def borr(self,borr_book):
+        self.borr_book=borr_book
+        print("borrowed succesful",self.borr_book)
+
+l=library("r",20,30)
+l.get_quantity()
+l.set_quantity(40)
+l.cal()
+p=premium_book("s",77,True,30)
+p.cal()
+
+
+k=kid()
+k.borr("python")
