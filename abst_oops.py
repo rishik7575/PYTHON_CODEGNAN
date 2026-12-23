@@ -317,52 +317,117 @@
 # class child(library):
 #     def info(self,book_name,quantity):
 
-from abc import ABC,abstractmethod
+# from abc import ABC,abstractmethod
 
-class library:
-    def __init__(self,name,quantity,price):
-        self.name=name
-        self.__quantity=quantity
-        self.price=price
-        self.membership_attr = False
-    def get_quantity(self):
-        return self.__quantity
-    def set_quantity(self,amount):
-        if  amount>=0 :
-            self.__quantity=self.__quantity+amount
-            print("value updated",self.__quantity)
-        else:
-            print("not unpaded")
-    def cal(self):
-            if not self.membership_attr:
-             discount= self.price*0.05     
-             print(discount)   
-class premium_book(library):
-    def __init__(self,name,quantity,membership_attr,price):
-        super().__init__(name,quantity,price)        
-        self.membership_attr=membership_attr
+# class library:
+#     def __init__(self,name,quantity,price):
+#         self.name=name
+#         self.__quantity=quantity
+#         self.price=price
+#         self.membership_attr = False
+#     def get_quantity(self):
+#         return self.__quantity
+#     def set_quantity(self,amount):
+#         if  amount>=0 :
+#             self.__quantity=self.__quantity+amount
+#             print("value updated",self.__quantity)
+#         else:
+#             print("not unpaded")
+#     def cal(self):
+#             if not self.membership_attr:
+#              discount= self.price*0.05     
+#              print(discount)   
+# class premium_book(library):
+#     def __init__(self,name,quantity,membership_attr,price):
+#         super().__init__(name,quantity,price)        
+#         self.membership_attr=membership_attr
     
-    def cal(self):
-        if self.membership_attr:
-            discount= self.price*0.15
-            print(discount)
+#     def cal(self):
+#         if self.membership_attr:
+#             discount= self.price*0.15
+#             print(discount)
 
-class borrow(ABC):
-    @abstractmethod
-    def borr(self):
-        pass
-class kid(borrow):
-    def borr(self,borr_book):
-        self.borr_book=borr_book
-        print("borrowed succesful",self.borr_book)
+# class borrow(ABC):
+#     @abstractmethod
+#     def borr(self):
+#         pass
+# class kid(borrow):
+#     def borr(self,borr_book):
+#         self.borr_book=borr_book
+#         print("borrowed succesful",self.borr_book)
 
-l=library("r",20,30)
-l.get_quantity()
-l.set_quantity(40)
-l.cal()
-p=premium_book("s",77,True,30)
-p.cal()
+# l=library("r",20,30)
+# l.get_quantity()
+# l.set_quantity(40)
+# l.cal()
+# p=premium_book("s",77,True,30)
+# p.cal()
 
 
-k=kid()
-k.borr("python")
+# k=kid()
+# k.borr("python")
+
+
+# from abc import ABC,abstractmethod
+
+
+# class cust:
+#     def __init__(self,name,number,bill):
+#         self.name=name
+#         self.__number=number
+#         self.bill=bill
+       
+#     def get_number(self):
+#         return self.__number
+#     def set_number(self,number):
+#         if str(len(number))==10:
+#             self.__number=str(number)
+#             print("valid number",self.__number)
+#         else:
+#             print("invalid number")
+#     def info(self):
+#             print(self.name)
+#             print(self.get_number())
+        
+# class prem(cust):
+#     def __init__(self,name,number,mem_id,bill):
+#         super().__init__(name,number,bill)
+#         self.mem_id=mem_id  
+#     def cal(self): 
+#          disc=self.bill*0.15
+#          self.bill-=disc
+#          print(self.bill)
+# class non_prem(cust):
+#     def cal(self):
+#           disc=self.bill*0.05
+#           self.bill-=disc
+#           print(self.bill)
+# class paymet(ABC):
+#     @abstractmethod
+#     def process(self):
+#         pass
+# class upi(paymet):
+#     def process(self):
+#         print("paymnet done to upi:")
+# class card(paymet):
+#     def process(self):
+#         print("paymnet done to card:")
+
+
+# c=cust("r",7569559330,3000)
+# c.info()
+# c.get_number()
+# c.set_number('9347338231')
+
+# p=prem("s",9876543211,101,4000)
+# p.cal()
+
+# n=non_prem("g",9876543213,6000)
+# n.cal()
+
+
+# c = card()
+# c.process()
+
+
+    
