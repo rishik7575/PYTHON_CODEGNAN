@@ -64,8 +64,8 @@
 ############################################################################################################################
 
 
-import re
-text="My ID is AB123CD456"
-result=re.findall(r"\d+",text)
+# import re
+# text="My ID is AB123CD456"
+# result=re.findall(r"\d+",text)
 
-print(result)
+# print(result)
