@@ -1,64 +1,71 @@
-#  Regular Expressions(Regex)
-
-
-
-##it is a sequence of characters used to search,validation and extract specific pattern from a string
-
-
-
-
-
-# import re
-# text = "my phone number is 9876543210"
-# pattern = r"\d{10}"                                ##here we are creating a pattern as 10 digits   ### r " " is starting of regular expression
-# result= re.search(pattern, text)
-# if result:              
-#     print("phone number found",result )
-# else:
-#     print("phone number found")
-
-
-
-##why do we need regular expression?
-# ---->for proper validation  
-#  Python modules
-# python provieds built in modules called "re"  
-#  import re
-
-#  re.match()  --> it checks for a match at the biginning of a string
-#  re.search() --> findes the first matting pattern any where in the string
-#  re.find()   --> returns all the matching occurances 
-#  re.sub()    --> replaces matching patterns 
-#  re.split()  --> splits a string based on pattern
-#  re.fullmatch() --> it checks weather entire string matches the pattern
-
-
-# import re
-# text= "python is easy"
-# result =re.match("python",text)
+#Regular Expressions(Regex)
+#It is a sequence of characters used to search, validate and extract specific pattern from a string
+#Eg: Registration form: 10 digits number, email formatting, password has upper case, lower case, special chars, numericals, 8 letters minimum
+# import re 
+# text = "My phone no is 1234567890"
+# pattern = r"d/{10}"
+# result = re.search(pattern, text)
 # if result:
-#     print("match")
+#     print("Phone no found")
 # else:
-#     print("not match")    
-
-
-# import re
-# text= "python is easy"
-# result =re.search("is",text)
+#     print("Phone no not found")
+#Why do we need RE?
+#1. For Proper validation, 2.Only upper case letters , 3. email like patterns
+#Python re modules: python provides built-in modules called "re", import re, there are many functions here, 1. re.match()-> it checks for a match at the beginning of the string 
+#2. re.search()-> it finds the first matching pattern anywhere in the string
+#3. re.findall()->returns all the matching occurences 
+#4. re.sub()-> replaces matching patterns 
+#5.re.split()->Splits a string based on pattern
+#6.re.fullmatch()-> it checks whether entire string matches the pattern
+# import re #re.match
+# text = "Python is easy"
+# result = re.match("easy", text)
 # if result:
-#     print("match")
+#     print("Match found")
 # else:
-#     print("not match")    
-
+#     print("Match not found")
+#re.search()-->
+# import re
+# text = "Language Python is easy"
+# result = re.search("Python", text)
+# if result:
+#     print("Match Found")
+#     print(result.group())
+# else:
+#     print("Match not found")
+#re.find()-->
+# import re
+# text = "My numbers are 123, 456, 789"
+# result = re.findall(r"\d+", text)
+# print(result)
+# import re
+# text = "My mobile no is 1234567890"
+# result = re.sub(r"\d", "*", text)
+# print(result)
+# import re
+# text = "Python is easy. Python is powerful"
+# result = re.sub("Python", "Java", text)
+# print(result)
+#split()->It splits based on a pattern
+# import re
+# text ="Python, Java;C++: HTML" 
+# result = re.split(r"[,:;]", text)
+# print(result)
+#Character classes- it defines specific categories of characters like \d- Any digit between 0-9, \D- any non-digit (A,B,C), \w- word characters(letters, special characters, digits) like python_123
+#\W- non-word characters(@,#,$,!),\s- white spaces(space, tab, new line), \S- non-white spaces (Python), \d+ -->combining numbers into single number like 123-->1
 
 # import re
-# text= "there are few numbers 101,102,222,3,3,4"
-# result =re.findall(r"\d+",text)   
-# print(result) 
+# text = "Python123"
+# print(re.findall(r"\d", text))
+# print(re.findall(r"\D", text))
+# print(re.findall(r"\w", text))
+
+
+############################################################################################################################
 
 
 import re
+text="My ID is AB123CD456"
+result=re.findall(r"\d+",text)
 
-text= "the number is 9876543211"
-result =re.sub(r"\d","*",text)   
-print(result) 
+print(result)
