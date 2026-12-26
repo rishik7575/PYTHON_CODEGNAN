@@ -27,5 +27,11 @@ import numpy as np
 # a=np.arange(1,10,2)
 # print(a)
 
-a=np.linspace(1,10,5)
+# a=np.random.random(7)
+# print(a)
+
+# a=np.random.uniform(20,80,6)
+# print(a)
+
+a=np.random.uniform(20,80,6)
 print(a)
