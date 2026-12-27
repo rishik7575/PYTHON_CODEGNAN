@@ -29,11 +29,11 @@
 
 ##4
 
-numbers = [10, 50, 30, 40, 20]
-sort=[]
-for i in numbers:
-    if i>sort:
-        sort=sort.append(i)
-    else:
-        
+# numbers = [10, 50, 30, 40, 20]
+# sort=[]
+# for i in numbers:
+#     if i>sort:
+#         sort=sort.append(i)
+#     else:
+
 
