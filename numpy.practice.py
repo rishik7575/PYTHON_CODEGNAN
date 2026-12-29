@@ -35,3 +35,5 @@ import numpy as np
 
 a=np.random.uniform(20,80,6)
 print(a)
+
+

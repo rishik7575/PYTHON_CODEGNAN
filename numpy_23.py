@@ -7,3 +7,4 @@ marks = pd.Series(
 )
 print(marks)
 print(marks["rahul"])
+

@@ -14,7 +14,7 @@
 # # supports vectorized operations
 # # used for ml model calculations
 
-# # creating Numpy arrays
+#  creating Numpy arrays
 # # 1D array
 # # import numpy as np
 # # arr=np.array([10,20,30,40,50])
