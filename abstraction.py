@@ -4,7 +4,7 @@
 #         self.name=name
 #     def display(self):
 #         print("emp name",self.name)  
-#     @abstractmethod                                ##using abstractionmethod to perform abstraction
+#     @abstractmethod                                #using abstractionmethod to perform abstraction
 #     def claiculate_salery(self):                   ##we use pass because we should not define anything in abstract calling methon
 #         pass                                        
 # class developer(Employess):                        ##always abstract method is called and declared in child class
