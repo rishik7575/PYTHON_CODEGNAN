@@ -122,9 +122,10 @@
 
 # Load the Titanic dataset
 
-import pandas as pd
 import matplotlib.pyplot as plt
-df = pd.read_csv('/content/Titanic-Dataset.csv')
+import pandas as pd
+
+df = pd.read_csv(r"Titanic-Dataset.csv")
 
 # Calculate average fare per passenger class (using correct capitalized column names)
 average_fare = df.groupby('Pclass')['Fare'].mean()
@@ -144,3 +145,6 @@ plt.xlabel('Passenger Class')
 plt.ylabel('Average Fare')
 plt.grid(True)
 plt.show()
+
+
+##
